@@ -1,10 +1,10 @@
-# 🚀 Kubernetes Proxmox Lab: Professional GitOps & IaC
+# 🚀 Homelab with Proxmox and Kubernetes
 
-[![IaC Lint & Validation](https://github.com/thiago/devopspro-adm-kubernetes/actions/workflows/lint.yml/badge.svg)](https://github.com/thiago/devopspro-adm-kubernetes/actions)
+[![IaC Lint & Validation](https://github.com/tdsantos/proxmox-k8s-gitops/actions/workflows/lint.yml/badge.svg)](https://github.com/tdsantos/proxmox-k8s-gitops/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-v1.31-blue?logo=kubernetes)](https://kubernetes.io/)
 
-This repository documents my journey in building a production-grade Kubernetes environment from scratch on **Proxmox Virtual Environment**. It evolves from basic manual setups to a fully automated **GitOps** and **Infrastructure-as-Code (IaC)** ecosystem.
+This repository documents my journey in building a production-grade **Homelab with Proxmox and Kubernetes** from scratch. It evolves from basic manual setups to a fully automated **GitOps** and **Infrastructure-as-Code (IaC)** ecosystem.
 
 ---
 
