@@ -1,0 +1,18 @@
+# Sensitive files
+.vaultpass
+terraform.tfvars
+secrets.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.log
+tf.plan
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.agent/
