@@ -101,5 +101,5 @@ I follow industry best practices for secret management even in a home lab enviro
 
 ---
 
-## 👨‍💻 Author
-**Thiago (DevOps Pro)** - *Actively studying and implementing modern DevOps practices.*
+## 👨💻 Author
+**Thiago Santos** - *Actively studying and implementing modern DevOps practices.*
