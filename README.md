@@ -49,6 +49,8 @@ graph TD
 | **IaC** | [Terraform](https://www.terraform.io/) |
 | **Configuration** | [Ansible](https://www.ansible.com/) |
 | **Orchestration** | [Kubernetes](https://kubernetes.io/) |
+| **CNI** | [Calico](https://www.tigera.io/project-calico/) |
+| **Dashboard** | [Portainer CE](https://www.portainer.io/) |
 | **GitOps** | [Argo CD](https://argoproj.github.io/cd/) |
 | **CI/CD** | [GitHub Actions](https://github.com/features/actions) |
 | **Observability** | Prometheus & Grafana |
@@ -95,6 +97,7 @@ I follow industry best practices for secret management even in a home lab enviro
 - [x] Infrastructure provisioning with Terraform.
 - [x] Automated Kubernetes setup with Ansible.
 - [x] Security Hardening (Ansible Vault implementation).
+- [x] Cluster Dashboard (Portainer CE).
 - [/] **Phase 2**: CI/CD Pipeline integration with GitHub Actions.
 - [ ] **Phase 3**: GitOps deployment with Argo CD.
 - [ ] **Phase 4**: Full Observability stack (kube-prometheus-stack).

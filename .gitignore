@@ -9,10 +9,12 @@ secrets.yml
 *.tfstate.backup
 *.log
 tf.plan
+crash.log
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Misc
+# IDE / Misc
 .agent/
+.vscode/

@@ -46,7 +46,7 @@ resource "proxmox_vm_qemu" "control_plane" {
   }
 
   provisioner "file" {
-    source      = "setup_k8s.sh"
+    source      = "scripts/setup_k8s.sh"
     destination = "/tmp/setup_k8s.sh"
   }
 
@@ -107,7 +107,7 @@ resource "proxmox_vm_qemu" "workers" {
   }
 
   provisioner "file" {
-    source      = "setup_k8s.sh"
+    source      = "scripts/setup_k8s.sh"
     destination = "/tmp/setup_k8s.sh"
   }
 
