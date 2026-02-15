@@ -31,9 +31,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install Ansible-lint
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ansible-lint
+        run: pip install ansible-lint
 
       - name: Ansible Lint
         run: ansible-lint .
