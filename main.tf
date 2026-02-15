@@ -4,19 +4,19 @@ resource "proxmox_vm_qemu" "control_plane" {
   vmid        = 200
   clone       = "ubuntu-2204-cloudinit"
   agent       = 1
-  
-  cores       = 2
-  sockets     = 1
-  memory      = 4096
-  cpu         = "host"
-  scsihw      = "virtio-scsi-pci"
-  bootdisk    = "scsi0"
+
+  cores    = 2
+  sockets  = 1
+  memory   = 4096
+  cpu      = "host"
+  scsihw   = "virtio-scsi-pci"
+  bootdisk = "scsi0"
 
   disk {
-    slot    = 0
-    size    = "12G"
-    type    = "scsi"
-    storage = "local-lvm"
+    slot     = 0
+    size     = "12G"
+    type     = "scsi"
+    storage  = "local-lvm"
     iothread = 1
   }
 
@@ -46,7 +46,7 @@ resource "proxmox_vm_qemu" "control_plane" {
   }
 
   provisioner "file" {
-    source      = "setup_k8s.sh"
+    source      = "scripts/setup_k8s.sh"
     destination = "/tmp/setup_k8s.sh"
   }
 
@@ -66,18 +66,18 @@ resource "proxmox_vm_qemu" "workers" {
   clone       = "ubuntu-2204-cloudinit"
   agent       = 1
 
-  cores       = 2
-  sockets     = 1
-  memory      = 4096
-  cpu         = "host"
-  scsihw      = "virtio-scsi-pci"
-  bootdisk    = "scsi0"
+  cores    = 2
+  sockets  = 1
+  memory   = 4096
+  cpu      = "host"
+  scsihw   = "virtio-scsi-pci"
+  bootdisk = "scsi0"
 
   disk {
-    slot    = 0
-    size    = "12G"
-    type    = "scsi"
-    storage = "local-lvm"
+    slot     = 0
+    size     = "12G"
+    type     = "scsi"
+    storage  = "local-lvm"
     iothread = 1
   }
 
@@ -86,7 +86,7 @@ resource "proxmox_vm_qemu" "workers" {
     bridge = "vmbr0"
   }
 
-   lifecycle {
+  lifecycle {
     ignore_changes = [
       network,
     ]
@@ -107,7 +107,7 @@ resource "proxmox_vm_qemu" "workers" {
   }
 
   provisioner "file" {
-    source      = "setup_k8s.sh"
+    source      = "scripts/setup_k8s.sh"
     destination = "/tmp/setup_k8s.sh"
   }
 
