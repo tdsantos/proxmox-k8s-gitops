@@ -18,3 +18,9 @@ Thumbs.db
 # IDE / Misc
 .agent/
 .vscode/
+
+# Kubernetes / Secrets
+admin.conf
+kubeconfig
+*.kubeconfig
+.kube/

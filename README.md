@@ -90,6 +90,31 @@ I follow industry best practices for secret management even in a home lab enviro
    ansible-playbook -i inventory.ini cluster_setup.yml --vault-password-file .vaultpass
    ```
 
+### 4. Accessing the Cluster
+After the playbook finishes, the cluster is ready. To manage it from your local machine:
+
+1.  **Retrieve the Kubeconfig** from the master node:
+    ```bash
+    mkdir -p ~/.kube
+    scp -i ~/.ssh/id_proxmox_k8s ubuntu@192.168.0.32:/etc/kubernetes/admin.conf ~/.kube/proxmox-config
+    ```
+    *(Note: Replace `192.168.0.32` with your master node IP if different)*
+
+2.  **Configure Access**:
+    You can export the variable for the current session:
+    ```bash
+    export KUBECONFIG=~/.kube/proxmox-config
+    kubectl get nodes
+    ```
+
+    **Pro Tip**: Add this alias to your shell configuration (`~/.zshrc` or `~/.bashrc`) to easily switch contexts:
+    ```bash
+    # Switch to Proxmox Cluster
+    alias k-proxmox="export KUBECONFIG=~/.kube/proxmox-config; echo 'Context: PROXMOX'"
+    # Switch to Default (e.g., Minikube/Docker)
+    alias k-default="unset KUBECONFIG; echo 'Context: DEFAULT'"
+    ```
+
 ---
 
 ## 🛤️ Evolution Roadmap
